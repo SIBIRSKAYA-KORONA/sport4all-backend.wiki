@@ -20,7 +20,7 @@
 
 Выставляем созданному пользователю привилегии
 
-> ``` postgres=# ALTER USER forum_user WITH SUPERUSER; ```
+> ``` postgres=# alter user sport4all_user with SUPERUSER; ```
 
 После этого бэкенд-приложение со стандартными значениями в конфиге сможет приконнектиться к базе
 
