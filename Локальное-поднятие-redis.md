@@ -4,4 +4,4 @@
 3. sudo systemctl restart redis.service
 4. убеждаемся, что все ок:
 * `sudo systemctl status redis`
-* `redis-cli`, `> ping`
+* `redis-cli`, `ping`
